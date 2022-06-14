@@ -1,5 +1,5 @@
 # Environment variables
-The application needs some variables that 
+The application needs some variables for proper functioning. It is pretty useless without it. 
 
 ## Adding environment variables
 Create a file named `.env.local` in the root directory of the application. This file will contain important information for the application. The structure of the file is as follows:
